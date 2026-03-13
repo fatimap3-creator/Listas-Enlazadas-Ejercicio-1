@@ -1,0 +1,11 @@
+C:\Users\Fatima\source\repos\ListaEnlazadaEstudiantes\ListaEnlazadaEstudiantes\bin\Debug\ListaEnlazadaEstudiantes.exe.config
+C:\Users\Fatima\source\repos\ListaEnlazadaEstudiantes\ListaEnlazadaEstudiantes\bin\Debug\ListaEnlazadaEstudiantes.exe
+C:\Users\Fatima\source\repos\ListaEnlazadaEstudiantes\ListaEnlazadaEstudiantes\bin\Debug\ListaEnlazadaEstudiantes.pdb
+C:\Users\Fatima\source\repos\ListaEnlazadaEstudiantes\ListaEnlazadaEstudiantes\obj\Debug\ListaEnlazadaEstudiantes.csproj.AssemblyReference.cache
+C:\Users\Fatima\source\repos\ListaEnlazadaEstudiantes\ListaEnlazadaEstudiantes\obj\Debug\ListaEnlazadaEstudiantes.Form1.resources
+C:\Users\Fatima\source\repos\ListaEnlazadaEstudiantes\ListaEnlazadaEstudiantes\obj\Debug\ListaEnlazadaEstudiantes.Properties.Resources.resources
+C:\Users\Fatima\source\repos\ListaEnlazadaEstudiantes\ListaEnlazadaEstudiantes\obj\Debug\ListaEnlazadaEstudiantes.csproj.GenerateResource.cache
+C:\Users\Fatima\source\repos\ListaEnlazadaEstudiantes\ListaEnlazadaEstudiantes\obj\Debug\ListaEnlazadaEstudiantes.csproj.CoreCompileInputs.cache
+C:\Users\Fatima\source\repos\ListaEnlazadaEstudiantes\ListaEnlazadaEstudiantes\obj\Debug\ListaEnlazadaEstudiantes.exe
+C:\Users\Fatima\source\repos\ListaEnlazadaEstudiantes\ListaEnlazadaEstudiantes\obj\Debug\ListaEnlazadaEstudiantes.pdb
+C:\Users\Fatima\source\repos\ListaEnlazadaEstudiantes\ListaEnlazadaEstudiantes\obj\Debug\ListaEnlazadaEstudiantes.exe.config
